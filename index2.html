@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .form-container {
+            background: white;
+            padding: 30px;
+            border: 3px solid #8b5cf6;
+            border-radius: 15px;
+            width: 350px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            color: #1e3a8a;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 2px solid #8b5cf6;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(to right, #2563eb, #1e3a8a);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1 id="top">CONTENIDO:</h1>
+            <ul>
+                <li id="Seccion1">
+                    <a href="#seccion1">Seccion 1</a>                </li>
+                </li>
+                <li id="Seccion2">
+                    <a href="#seccion2">Seccion 2</a>
+                </li>
+                <li id="Seccion3">
+                    <a href="#seccion3">Seccion 3</a>
+                </li>
+            </ul>
+        <hr>
+        <section>
+            <h3 id="seccion1">Seccion 1</h3>
+            <img 
+                src="./Semana 2/Image/sample-city-park-400x300.jpg" 
+                alt="Caminando solo en el parque"
+            >
+            <br>
+            <section>
+                <h4>HOLA</h4>
+            </section>
+            <strong>HOLA</strong>
+            <blockquote cite="https://example.com">
+            La educación es el arma más poderosa para cambiar el mundo.
+            </blockquote>
+            <p>Como dijo alguien: <q>El conocimiento es poder</q>.</p>
+            <p>Es <strong>muy importante</strong> guardar los datos correctamente.</p>
+            <iframe src="https://www.google.com/maps/embed?..." width="600" height="400"></iframe>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam culpa doloremque atque soluta nihil, suscipit ipsa nesciunt impedit! Quidem consectetur sunt esse adipisci culpa dolorum impedit voluptatum veritatis, exercitationem placeat?</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam culpa doloremque atque soluta nihil, suscipit ipsa nesciunt impedit! Quidem consectetur sunt esse adipisci culpa dolorum impedit voluptatum veritatis, exercitationem placeat?</p>
+        </section>
+        <ul>
+            <li id="Volver">
+                <a href="#top">Volver arriba</a>                </li>
+            </li>
+        </ul>
+        <hr>
+        <section>
+            <h3 id="seccion2">Seccion 2</h3>
+            <video controls width="540" height="360" poster="./Semana 2/Img/sample-birch-400x300.jpg">
+                Tu navegador no soporta la etiqueta de video
+                <source src="./Semana 2/Video/sample-30s-720p.mp4">
+            </video>
+            <iframe width="560" height="315" 
+                src="https://www.youtube.com/embed/VIDEO_ID" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam culpa doloremque atque soluta nihil, suscipit ipsa nesciunt impedit! Quidem consectetur sunt esse adipisci culpa dolorum impedit voluptatum veritatis, exercitationem placeat?</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam culpa doloremque atque soluta nihil, suscipit ipsa nesciunt impedit! Quidem consectetur sunt esse adipisci culpa dolorum impedit voluptatum veritatis, exercitationem placeat?</p>
+        </section>
+        <ul>
+            <li id="Volver">
+                <a href="#top">Volver arriba</a>                </li>
+            </li>
+        </ul>
+        <hr>
+        <section>
+            <h3 id="seccion3">Seccion 3</h3>
+            <audio controls>
+                <source src="./Semana 2/Audio/sample-speech-20m.mp3">
+            </audio>
+            <style>
+                /* body {
+                    font-family: Arial, sans-serif;
+                    background: #0f172a;
+                    color: white;
+                    display: flex;
+                    justify-content: center;
+                    margin-top: 50px;
+                } */
+
+                table {
+                    border-collapse: collapse;
+                    width: 600px;
+                    background: #27b746;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+                }
+
+                th {
+                    background: #38bdf8;
+                    color: #0f172a;
+                    padding: 12px;
+                    text-transform: uppercase;
+                }
+
+                td {
+                    padding: 12px;
+                    text-align: center;
+                }
+
+                tr:nth-child(even) {
+                    background: #03a09b;
+                }
+
+                tr:hover {
+                    background: #0f64db;
+                    transition: 0.3s;
+                }
+            </style>
+            <table>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Edad</th>
+                    <th>Carrera</th>
+                </tr>
+
+                <tr>
+                    <td>Cesar</td>
+                    <td>20</td>
+                    <td>Sistemas</td>
+                </tr>
+
+                <tr>
+                    <td>Ana</td>
+                    <td>22</td>
+                    <td>Medicina</td>
+                </tr>
+
+                <tr>
+                    <td>Luis</td>
+                    <td>19</td>
+                    <td>Derecho</td>
+                </tr>
+            </table>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam culpa doloremque atque soluta nihil, suscipit ipsa nesciunt impedit! Quidem consectetur sunt esse adipisci culpa dolorum impedit voluptatum veritatis, exercitationem placeat?</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam culpa doloremque atque soluta nihil, suscipit ipsa nesciunt impedit! Quidem consectetur sunt esse adipisci culpa dolorum impedit voluptatum veritatis, exercitationem placeat?</p>
+        </section>
+        <ul>
+            <li id="Volver">
+                <a href="#top">Volver arriba</a>                </li>
+            </li>
+        </ul>
+    <hr>
+    </main>
+    <div class="form-container">
+        <h2>CONTACTO</h2>
+
+        <form>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email">
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje"></textarea>
+
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </div>
+    <footer>
+        <h3>Correo Institucional</h3>
+        <p>Email:
+            <a href="mailto:23221025@unamad.edu.pe">23221025@unamad.edu.pe</a>
+        </p>
+        <h3>Telefono</h3>
+        <p>Telefono:
+            <a href="tel:987041617">987041617</a>
+        </p>
+    </footer>
+</body>
+</html>
